@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mark Magweregwede — Software Developer · AI & Machine Learning · Data Analytics</title>
-  <meta name="description" content="Mark Magweregwede — Software Developer specialising in AI, machine learning, and data analytics. AWS-certified Computer Science graduate based in Johannesburg, South Africa, building AI-enabled digital health and data platforms in Python." />
+  <title>Mark Magweregwede — Cloud &amp; Software Engineer</title>
+  <meta name="description" content="Mark Magweregwede — Cloud and software engineer in Johannesburg, South Africa. AWS-certified Computer Science graduate building web applications, data systems and machine-learning tools." />
   <meta name="author" content="Mark Magweregwede" />
 
   <!-- Open Graph / social -->
-  <meta property="og:title" content="Mark Magweregwede — Software Developer · AI & Machine Learning · Data Analytics" />
-  <meta property="og:description" content="Building AI-enabled software and data-analytics platforms in Python — machine learning, cloud, and digital health." />
+  <meta property="og:title" content="Mark Magweregwede — Cloud &amp; Software Engineer" />
+  <meta property="og:description" content="Web applications, data systems and machine-learning tools in Python, Django, React and AWS." />
   <meta property="og:type" content="website" />
 
   <!-- Favicon (inline SVG, no external file needed) -->
@@ -307,12 +307,11 @@
         border-bottom: 1px solid var(--border);
         padding: 24px 28px;
         gap: 20px;
-        transform: translateX(100%);
-        transition: transform 0.25s ease;
+        display: none;
         align-items: flex-start;
         min-width: 200px;
       }
-      .nav-links.open { transform: translateX(0); }
+      .nav-links.open { display: flex; }
       .menu-btn { display: block; }
       .edu-grid { grid-template-columns: 1fr; }
       section { padding: 44px 0; }
@@ -346,9 +345,9 @@
   <section class="hero" id="top">
     <div class="container">
       <div class="hero-photo">MM</div>
-      <h1>Hi, I'm Mark — a <span class="role">Software Developer</span></h1>
-      <p class="tagline">Building AI-enabled software and data-analytics platforms in Python — machine learning, observability, cloud, and digital health.</p>
-      <p class="location">📍 Harare, Zimbabwe</p>
+      <h1>Hi, I'm Mark — a <span class="role">Cloud &amp; Software Engineer</span></h1>
+      <p class="tagline">I build web applications, data systems and machine-learning tools, mainly in Python.</p>
+      <p class="location">📍 Johannesburg, South Africa</p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View my work →</a>
         <a href="resume.pdf" class="btn btn-ghost" download>Download résumé</a>
@@ -369,14 +368,14 @@
       <h2 class="section-title">A bit about me</h2>
       <div class="about-grid">
         <div class="about-text">
-          <p>I'm a <strong>Computer Science graduate</strong> (BSc Honours, University of Zimbabwe, 2.1) and <strong>AWS-certified developer</strong> who builds software systems and data-analytics platforms in Python, comfortable across the machine-learning toolchain.</p>
-          <p>I enjoy applying predictive modelling and AI to real problems — in digital health, logistics, and climate — pairing software engineering with data analysis and a solid grounding in cloud and systems monitoring.</p>
-          <p>Currently a <strong>remote Researcher (Software, AI &amp; Data Systems) with the SAMRC-funded DHAIOH unit, University of Venda</strong>, where I build AI-enabled digital health and surveillance platforms for the mining sector.</p>
+          <p>I'm a <strong>Computer Science graduate</strong> (BSc Honours, University of Zimbabwe, 2.1) and <strong>AWS Certified Developer Associate</strong>. I build back-ends in Python with Django and Django REST Framework, front-ends in React, Next.js and TypeScript, and data layers in PostgreSQL.</p>
+          <p>I'm currently a <strong>researcher and Technical Lead on a digital health project for the mining sector</strong> with the SAMRC-funded DHAIOH unit at the University of Venda, working remotely.</p>
+          <p>Before that I delivered network, CCTV and access control projects, so I also bring practical grounding in networking, systems monitoring and cybersecurity.</p>
           <div class="quick-facts">
             <span class="fact"><b>BSc</b> Computer Science (2.1)</span>
             <span class="fact"><b>AWS</b> Developer Associate</span>
             <span class="fact"><b>ISC2</b> Certified in Cybersecurity</span>
-            <span class="fact">Based in <b>Harare</b></span>
+            <span class="fact">Based in <b>Johannesburg</b></span>
           </div>
         </div>
       </div>
@@ -389,15 +388,38 @@
       <div class="reveal">
         <p class="eyebrow">Projects</p>
         <h2 class="section-title">Things I've built</h2>
-        <p class="section-sub">A selection of AI, software, and infrastructure work. Each repo has a README with more detail.</p>
+        <p class="section-sub">Machine learning, software and networking work. Public projects link to their code, and each README says what works and what is a demo.</p>
       </div>
       <div class="projects-grid">
 
         <article class="project-card reveal">
-          <h3>TripAI</h3>
-          <p class="summary">Logistics analytics platform with a real-time dashboard visualising KPIs, trip performance, and predictive travel-time analysis.</p>
+          <h3>AMD Nexus</h3>
+          <p class="summary">Forecasts acid mine drainage at 403 South African river monitoring stations, up to 14 days ahead, using public water, climate and satellite data. R² of 0.74 for 7-day sulphate forecasts on held-out 2018–2025 data, against 0.61 for assuming no change.</p>
           <div class="tech-tags">
-            <span>Django</span><span>SQL</span><span>Power BI</span><span>Python</span>
+            <span>Python</span><span>LightGBM</span><span>Streamlit</span>
+          </div>
+          <div class="project-links">
+            <span class="disabled">Private repository</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Job Pilot (iJOMS)</h3>
+          <p class="summary">Job management for field-service teams: several companies, five user roles, an enforced job lifecycle, automatic SLA escalation and a searchable audit trail, with 90 automated backend tests.</p>
+          <div class="tech-tags">
+            <span>Django REST</span><span>Next.js</span><span>PostgreSQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/madebymarko/ijoms" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://ijoms.vercel.app" target="_blank" rel="noopener">Live demo →</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>TripAI</h3>
+          <p class="summary">Logistics platform for trip records, KPI reports and demonstration travel-time forecasts.</p>
+          <div class="tech-tags">
+            <span>Django</span><span>SQL</span><span>Power BI</span><span>Docker</span>
           </div>
           <div class="project-links">
             <a href="https://github.com/madebymarko/TripAI" target="_blank" rel="noopener">GitHub →</a>
@@ -405,35 +427,71 @@
         </article>
 
         <article class="project-card reveal">
-          <h3>SENDit</h3>
-          <p class="summary">Trip logging system for Schweppes Zimbabwe to plan and record distribution trips, reducing data-entry errors and logistics costs.</p>
+          <h3>Attendance &amp; Hikvision ISAPI Tool</h3>
+          <p class="summary">A time-and-attendance demo covering shift detection, overtime approval, leave and payroll export, plus a command-line tool that reads Hikvision access terminals.</p>
           <div class="tech-tags">
-            <span>PHP</span><span>MySQL</span>
+            <span>React</span><span>TypeScript</span><span>Python</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/madebymarko/SENDit" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://codepoint-attendance.vercel.app" target="_blank" rel="noopener">Live demo →</a>
+            <a href="https://github.com/madebymarko/hikvision-isapi-cli" target="_blank" rel="noopener">ISAPI tool →</a>
           </div>
         </article>
 
         <article class="project-card reveal">
-          <h3>Sky Insight</h3>
-          <p class="summary">Collaborated on an AI assistant that gives farmers climate-trend insights to help anticipate weather patterns.</p>
+          <h3>Silicosis &amp; TB Risk Modelling</h3>
+          <p class="summary">Prototype screening, silica-exposure and zone-risk models on synthetic data for 3,000 mineworkers, supporting a University of Venda funding proposal. Not for clinical use.</p>
           <div class="tech-tags">
-            <span>Python</span><span>Machine Learning</span>
+            <span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span>
           </div>
           <div class="project-links">
-            <span class="disabled">Team project</span>
+            <span class="disabled">Private repository</span>
           </div>
         </article>
 
         <article class="project-card reveal">
-          <h3>Enterprise Security Deployments</h3>
-          <p class="summary">Delivered a 75-camera IP surveillance system (Plumtree Bakery), IoT-enabled alarm/camera systems (IBT College), and cloud-linked access control (Bakers Inn).</p>
+          <h3>MikroTik Hotspot Toolkit</h3>
+          <p class="summary">Scripts for multi-router hotspot deployments: network separation, firewall rules, captive portal and VPN remote management, with rollout and troubleshooting guides.</p>
           <div class="tech-tags">
-            <span>IP Surveillance</span><span>IoT</span><span>Networking</span><span>Access Control</span>
+            <span>RouterOS 7</span><span>WireGuard</span><span>Docker</span>
           </div>
           <div class="project-links">
-            <span class="disabled">Field deployments</span>
+            <span class="disabled">Private repository</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>ZDS Service</h3>
+          <p class="summary">Fault reporting and dispatch for a security installation company: an installable phone app with live updates, push notifications and an optional AI chatbot.</p>
+          <div class="tech-tags">
+            <span>FastAPI</span><span>PostgreSQL</span><span>React</span><span>Docker</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/madebymarko/zds-service" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>School Finance</h3>
+          <p class="summary">Working prototype for school fees that reads bank slips with OCR and has a person verify each payment.</p>
+          <div class="tech-tags">
+            <span>Next.js</span><span>TypeScript</span><span>Prisma</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/madebymarko/school-finance" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://school-finance-nu.vercel.app" target="_blank" rel="noopener">Live demo →</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Solar Ledger</h3>
+          <p class="summary">Prototype that bills tenants for shared solar power under flat, time-of-use and stepped tariffs.</p>
+          <div class="tech-tags">
+            <span>Next.js</span><span>TypeScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/madebymarko/solar-ledger" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://solar-ledger1.vercel.app" target="_blank" rel="noopener">Live demo →</a>
           </div>
         </article>
 
@@ -451,44 +509,37 @@
       <div class="skills-grid">
 
         <div class="skill-group reveal">
-          <h4>Languages</h4>
+          <h4>Programming &amp; APIs</h4>
           <div class="skill-pills">
-            <span>Python</span><span>Java</span><span>C</span><span>PHP</span><span>JavaScript</span><span>SQL</span>
+            <span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>PHP</span><span>SQL</span><span>Django</span><span>Django REST Framework</span><span>Flask</span><span>FastAPI</span><span>React.js</span><span>Next.js</span>
           </div>
         </div>
 
         <div class="skill-group reveal">
-          <h4>Web &amp; APIs</h4>
+          <h4>Cloud &amp; Infrastructure</h4>
           <div class="skill-pills">
-            <span>Django</span><span>Flask</span><span>FastAPI</span><span>REST APIs</span><span>React.js</span><span>Vite.js</span>
+            <span>AWS</span><span>Terraform</span><span>Docker</span><span>Linux</span><span>Git</span><span>Windows Server</span><span>Active Directory</span><span>LAN networking</span><span>VPN &amp; firewalls</span>
           </div>
         </div>
 
         <div class="skill-group reveal">
-          <h4>ML / AI</h4>
+          <h4>AI &amp; Machine Learning</h4>
           <div class="skill-pills">
-            <span>TensorFlow</span><span>PyTorch</span><span>Scikit-learn</span><span>Predictive Modelling</span>
+            <span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>SHAP</span><span>TensorFlow</span><span>PyTorch</span><span>Computer vision</span><span>Model evaluation</span>
           </div>
         </div>
 
         <div class="skill-group reveal">
           <h4>Data &amp; Analytics</h4>
           <div class="skill-pills">
-            <span>Power BI</span><span>Excel</span><span>SQL</span><span>Dashboarding</span>
+            <span>PostgreSQL</span><span>MySQL</span><span>Power BI</span><span>Excel</span><span>Streamlit</span><span>Dashboards</span><span>KPI reporting</span>
           </div>
         </div>
 
         <div class="skill-group reveal">
-          <h4>Cloud &amp; Infra</h4>
+          <h4>Practices</h4>
           <div class="skill-pills">
-            <span>AWS</span><span>Linux</span><span>Windows Server</span><span>Active Directory</span>
-          </div>
-        </div>
-
-        <div class="skill-group reveal">
-          <h4>Tools</h4>
-          <div class="skill-pills">
-            <span>Git</span><span>GitHub</span>
+            <span>CI/CD</span><span>Version control</span><span>Technical documentation</span><span>Agile collaboration</span><span>Cybersecurity fundamentals</span>
           </div>
         </div>
 
@@ -502,20 +553,21 @@
       <div class="reveal">
         <p class="eyebrow">Experience</p>
         <h2 class="section-title">Where I've worked</h2>
-        <p class="section-sub">Selected roles. Full history available on my résumé.</p>
+        <p class="section-sub">More detail is in my résumé.</p>
       </div>
       <div class="timeline reveal">
 
         <div class="exp-item">
           <div class="exp-head">
-            <h3>Researcher — Software, AI &amp; Data Systems</h3>
+            <h3>Researcher — Software Development, AI &amp; Data Systems</h3>
             <span class="dates">May 2026 – Present</span>
           </div>
           <div class="company">DHAIOH Extramural Unit, University of Venda · Remote</div>
           <ul>
-            <li>Software, AI, and data-systems researcher in the SAMRC-funded Digital Health &amp; AI for Occupational Health (DHAIOH) unit, building an AI-enabled digital health innovation platform.</li>
-            <li>Develop Power BI dashboards and secure, cloud-based systems integrating occupational-health, environmental, and surveillance data.</li>
-            <li>Build and integrate machine-learning components for disease-risk screening, predictive exposure analytics, and early-warning functionality.</li>
+            <li>Technical Lead on the SIF digital health project; wrote the feasibility assessment comparing wearable, handheld, fixed-site and point-of-care monitoring.</li>
+            <li>Designed a research data inventory with built-in privacy and ethics controls.</li>
+            <li>Develop dashboards and cloud-hosted databases for occupational-health, exposure and surveillance data.</li>
+            <li>Develop machine-learning components for disease-risk screening, exposure analytics and early warning.</li>
           </ul>
         </div>
 
@@ -524,11 +576,24 @@
             <h3>Junior Project Lead</h3>
             <span class="dates">Jul 2025 – Apr 2026</span>
           </div>
-          <div class="company">Zimbabwe Digital Security</div>
+          <div class="company">Zimbabwe Digital Security · Bulawayo, Zimbabwe</div>
           <ul>
-            <li>Planned and delivered technology projects across software, network systems, cloud-connected security, and IoT platforms.</li>
-            <li>Coordinated enterprise deployments — IP surveillance, access control, and remote monitoring — from scoping to handover.</li>
-            <li>Analysed system performance against SLAs and produced implementation plans and post-deployment evaluations.</li>
+            <li>Planned and delivered projects across software, network systems, cloud-connected security and AIoT platforms.</li>
+            <li>Coordinated deployment of IP surveillance, access control and remote-monitoring systems.</li>
+            <li>Analysed network and system performance against SLAs, and wrote the technical documentation used as operational manuals.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <h3>Network System Technician</h3>
+            <span class="dates">Jan 2025 – Jun 2025</span>
+          </div>
+          <div class="company">Zimbabwe Digital Security · Bulawayo, Zimbabwe</div>
+          <ul>
+            <li>Installed, configured and monitored business and residential networks for quality of service and SLA compliance.</li>
+            <li>Performed root-cause analysis on connectivity incidents, and integrated firewalls and physical access controls.</li>
+            <li>Provided technical support to clients.</li>
           </ul>
         </div>
 
@@ -537,11 +602,11 @@
             <h3>IT Intern</h3>
             <span class="dates">Aug 2023 – Jul 2024</span>
           </div>
-          <div class="company">Schweppes Zimbabwe Limited</div>
+          <div class="company">Schweppes Zimbabwe Limited · Harare, Zimbabwe</div>
           <ul>
-            <li>Designed and built SENDit, a PHP/MySQL trip-logging web app for fleet logistics, reducing data-entry errors and costs.</li>
-            <li>Supported the SharePoint rollout and Active Directory administration; gained hands-on SAP ERP experience.</li>
-            <li>Handled Spiceworks helpdesk support, server backups, and network-uptime monitoring.</li>
+            <li>Supported the SharePoint document-management rollout to reduce printing and stationery costs by up to 50%.</li>
+            <li>Administered Active Directory and ran cybersecurity awareness campaigns for staff.</li>
+            <li>Monitored server backups and network uptime for SAP and SharePoint, and resolved helpdesk incidents.</li>
           </ul>
         </div>
 
@@ -561,7 +626,7 @@
         <div class="edu-card reveal">
           <h4>Education</h4>
           <h3>BSc Honours, Computer Science</h3>
-          <p class="meta">University of Zimbabwe · Upper Second Class (2.1)</p>
+          <p class="meta">University of Zimbabwe · Upper Second Class (2.1) · 2025</p>
         </div>
 
         <div class="edu-card reveal">
@@ -583,7 +648,7 @@
     <div class="container reveal">
       <p class="eyebrow">Contact</p>
       <h2>Let's build something.</h2>
-      <p>I'm open to software, AI/ML, and data-analytics roles and interesting projects. The fastest way to reach me is email.</p>
+      <p>I'm open to software, cloud, data and machine-learning roles. The fastest way to reach me is email.</p>
       <div class="contact-actions">
         <a href="mailto:magweregwede10@gmail.com" class="btn btn-primary">Email me</a>
         <a href="resume.pdf" class="btn btn-ghost" download>Download résumé</a>

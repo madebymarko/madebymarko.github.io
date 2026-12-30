@@ -1,6 +1,6 @@
 # madebymarko.github.io
 
-Personal portfolio site for Mark Magweregwede — Software Developer (AI & Machine Learning · Data Analytics).
+Personal portfolio site for Mark Magweregwede — Cloud & Software Engineer.
 
 A single-file, dependency-free static site (`index.html`).
 
